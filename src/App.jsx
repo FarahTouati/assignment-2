@@ -1,35 +1,20 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+ import React from 'react'
+
+// Step 3: Define a variable OUTSIDE the component
+const courseTitle = "Web Development";
 
 function App() {
-  const [count, setCount] = useState(0)
+  // Step 2: Variable INSIDE the component
+  const studentName = "Farah Touati"; 
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <div>
+      <h1>My Creative React Project</h1>
+      
+      {/* Step 4: Displaying both using JSX curly braces */}
+      <p>Welcome to {courseTitle}, {studentName}!</p>
+    </div>
+  );
 }
 
-export default App
+export default App;
